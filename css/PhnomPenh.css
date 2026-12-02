@@ -1,0 +1,255 @@
+/* =========================================
+   PHNOM PENH PAGE STYLES
+   Uses shared variables and .wrap from ../style.css
+========================================= */
+
+.phnom-section {
+    padding: 64px 0;
+}
+
+.phnom-section .wrap {
+    width: min(1120px, 90%);
+    margin: 0 auto;
+}
+
+.phnom-header {
+    max-width: 780px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.phnom-header h1 {
+    margin: 10px 0 16px;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+}
+
+.phnom-intro {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: var(--muted, #666);
+}
+
+.phnom-about {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 32px;
+    margin-bottom: 64px;
+}
+
+.phnom-about-text,
+.phnom-about-info,
+.phnom-card,
+.phnom-day,
+.phnom-tips {
+    background: var(--surface, #fff);
+    color: var(--ink, #222);
+    border: 1px solid var(--line, #ddd);
+    border-radius: 14px;
+}
+
+.phnom-about-text,
+.phnom-about-info {
+    padding: 28px;
+}
+
+.phnom-about-text h3,
+.phnom-about-info h3,
+.phnom-attractions h3,
+.phnom-culture h3,
+.phnom-itinerary h3,
+.phnom-tips h3 {
+    margin: 0 0 18px;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.phnom-about-text p,
+.phnom-card p,
+.phnom-day p {
+    color: var(--muted, #666);
+    line-height: 1.8;
+}
+
+.phnom-about-info ul,
+.phnom-tips ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.phnom-about-info li,
+.phnom-tips li {
+    padding: 7px 0;
+    line-height: 1.65;
+}
+
+.phnom-attractions,
+.phnom-culture,
+.phnom-itinerary {
+    margin-bottom: 64px;
+}
+
+.phnom-controls {
+    display: flex;
+    gap: 14px;
+    margin: 24px 0 12px;
+}
+
+.phnom-controls input,
+.phnom-controls select {
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid var(--line, #ddd);
+    border-radius: 8px;
+    background: var(--surface, #fff);
+    color: var(--ink, #222);
+    font: inherit;
+}
+
+.phnom-controls input {
+    flex: 1;
+}
+
+.phnom-controls select {
+    flex: 0 0 240px;
+}
+
+.phnom-result,
+.phnom-empty {
+    color: var(--muted, #666);
+    margin: 14px 0 20px;
+}
+
+.phnom-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.phnom-card[hidden] {
+    display: none;
+}
+
+.phnom-card {
+    position: relative;
+    padding: 24px;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.phnom-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .08);
+}
+
+.phnom-number {
+    display: inline-block;
+    margin-right: 8px;
+    color: var(--accent, #a77b35);
+    font-weight: 700;
+}
+
+.phnom-tag {
+    display: inline-block;
+    margin: 0 0 14px;
+    color: var(--accent, #a77b35);
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.phnom-card h4 {
+    margin: 8px 0 10px;
+    font-size: 1.2rem;
+}
+
+.phnom-card p {
+    margin: 0;
+}
+
+.phnom-details {
+    display: none;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line, #ddd);
+}
+
+.phnom-details.show {
+    display: block;
+}
+
+.phnom-read-btn {
+    margin-top: 16px;
+    padding: 9px 15px;
+    border: 1px solid var(--accent, #a77b35);
+    border-radius: 7px;
+    background: transparent;
+    color: var(--ink, #222);
+    font: inherit;
+    cursor: pointer;
+}
+
+.phnom-read-btn:hover,
+.phnom-read-btn:focus-visible {
+    background: var(--accent, #a77b35);
+    color: var(--accent-ink, #fff);
+}
+
+.phnom-experience-grid .phnom-card {
+    min-height: 170px;
+}
+
+.phnom-day {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 20px;
+    align-items: start;
+    padding: 22px 24px;
+    margin-top: 16px;
+}
+
+.phnom-day > span {
+    color: var(--accent, #a77b35);
+    font-weight: 800;
+    letter-spacing: .06em;
+}
+
+.phnom-day h4 {
+    margin: 0 0 8px;
+}
+
+.phnom-tips {
+    padding: 28px;
+}
+
+@media (max-width: 850px) {
+    .phnom-about {
+        grid-template-columns: 1fr;
+    }
+
+    .phnom-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 580px) {
+    .phnom-section {
+        padding: 42px 0;
+    }
+
+    .phnom-controls {
+        flex-direction: column;
+    }
+
+    .phnom-controls select {
+        flex-basis: auto;
+    }
+
+    .phnom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .phnom-day {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
