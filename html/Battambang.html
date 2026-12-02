@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Battambang — Discover Cambodia</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/Battambang.css">
+  <script src="../java/Battambang.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Discover Cambodia</a>
+    <nav class="links" aria-label="Sections">
+      <a href="../index.html">Home</a>
+      <a href="#battambang">Overview</a>
+      <a href="#attractions">Attractions</a>
+      <a href="#culture">Culture &amp; Food</a>
+      <a href="#itinerary">Itinerary</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section id="battambang" class="bb-section">
+  <div class="wrap">
+    <div class="bb-header">
+      <p class="eyebrow">Explore Cambodia</p>
+      <h1>Discover Battambang</h1>
+      <p class="bb-intro">Battambang is a charming city in northwestern Cambodia, known for its colonial-era buildings, countryside scenery, traditional arts, local food, and relaxed riverside atmosphere. It is also a gateway to historic temples, caves, and rural villages.</p>
+    </div>
+
+    <figure class="bb-hero">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Battambang%20Cambodia%20city%20view.jpg" alt="City view of Battambang" fetchpriority="high">
+      <figcaption>Battambang, northwestern Cambodia</figcaption>
+    </figure>
+
+    <div class="bb-about">
+      <div class="bb-panel">
+        <h2>About Battambang</h2>
+        <p>Battambang is one of Cambodia's historic provincial cities. The Sangker River flows through the area, while the town centre features old shophouses and buildings from the colonial period.</p>
+        <p>Beyond the city, visitors can explore countryside farms, Buddhist temples, ancient sites, and limestone hills. Battambang is also known for its creative community and performing arts.</p>
+        <p>The city offers a slower pace of travel and a chance to experience everyday life in northwestern Cambodia.</p>
+      </div>
+      <aside class="bb-panel bb-facts">
+        <h2>Quick Information</h2>
+        <ul>
+          <li><strong>Country:</strong> Cambodia</li>
+          <li><strong>Region:</strong> Northwestern Cambodia</li>
+          <li><strong>Province:</strong> Battambang</li>
+          <li><strong>Famous for:</strong> Bamboo Train and Phnom Sampeau</li>
+          <li><strong>Language:</strong> Khmer</li>
+          <li><strong>Currency:</strong> Cambodian Riel (KHR)</li>
+          <li><strong>Best season:</strong> November–February</li>
+        </ul>
+      </aside>
+    </div>
+
+    <section id="attractions" class="bb-section-block">
+      <p class="eyebrow">Top Attractions</p>
+      <h2>Famous Places to Visit</h2>
+      <div class="bb-controls">
+        <input id="bbSearch" type="search" placeholder="Search tourist attractions..." aria-label="Search attractions">
+        <select id="bbCategory" aria-label="Filter attractions">
+          <option value="all">All Attractions</option>
+          <option value="temple">Temples &amp; History</option>
+          <option value="nature">Nature &amp; Countryside</option>
+          <option value="activity">Activities &amp; Culture</option>
+        </select>
+      </div>
+      <p id="bbResult" class="bb-result" aria-live="polite">Showing all attractions</p>
+      <div class="bb-grid" id="bbGrid">
+        <article class="bb-card" data-category="nature">
+          <span class="bb-number">01</span><span class="bb-tag">Mountain View</span>
+          <h3>Phnom Sampeau</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Phnom%20Sampeau%20Battambang%20Cambodia.jpg" alt="Phnom Sampeau limestone hill" loading="lazy">
+          <p>Phnom Sampeau is a limestone hill outside Battambang with temples, viewpoints, and important historical sites. The summit offers wide views across the surrounding countryside.</p>
+          <div class="bb-more"><p>Visitors can explore the hill and learn about its history. The area is also known for the evening flight of bats from nearby caves.</p></div>
+        </article>
+        <article class="bb-card" data-category="temple">
+          <span class="bb-number">02</span><span class="bb-tag">Angkorian Temple</span>
+          <h3>Phnom Banan</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Prasat%20Banan%20Battambang%20Cambodia.jpg" alt="Prasat Banan temple" loading="lazy">
+          <p>Phnom Banan is an ancient temple complex on a hill south of Battambang. Its stone towers and elevated setting make it a memorable historic destination.</p>
+          <div class="bb-more"><p>A staircase leads up to the temple area. Visitors should take care on the steps and bring water, especially on hot days.</p></div>
+        </article>
+        <article class="bb-card" data-category="temple">
+          <span class="bb-number">03</span><span class="bb-tag">Historic Temple</span>
+          <h3>Wat Ek Phnom</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Wat%20Ek%20Phnom%20Battambang.jpg" alt="Wat Ek Phnom temple ruins" loading="lazy">
+          <p>Wat Ek Phnom is an ancient Angkorian temple site near Battambang. The brick and sandstone remains stand beside a modern pagoda.</p>
+          <div class="bb-more"><p>The site offers a look at historic Khmer architecture and is often visited as part of a countryside trip.</p></div>
+        </article>
+        <article class="bb-card" data-category="activity">
+          <span class="bb-number">04</span><span class="bb-tag">Local Experience</span>
+          <h3>Bamboo Train (Norry)</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bamboo%20train%20Battambang%20Cambodia.jpg" alt="Bamboo train in Battambang" loading="lazy">
+          <p>The Bamboo Train, locally known as Norry, is a small open platform that travels along railway tracks through the countryside.</p>
+          <div class="bb-more"><p>The ride offers views of fields and rural landscapes. Check current operating arrangements locally before planning your visit.</p></div>
+        </article>
+        <article class="bb-card" data-category="activity">
+          <span class="bb-number">05</span><span class="bb-tag">Performing Arts</span>
+          <h3>Phare Ponleu Selpak</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Phare%20Ponleu%20Selpak%20Battambang.jpg" alt="Phare Ponleu Selpak arts centre" loading="lazy">
+          <p>Phare Ponleu Selpak is a Cambodian non-profit arts school and social organisation in Battambang. It supports young people through arts education and creative programmes.</p>
+          <div class="bb-more"><p>When performances or public events are scheduled, visitors may have an opportunity to experience contemporary Cambodian circus and arts.</p></div>
+        </article>
+        <article class="bb-card" data-category="nature">
+          <span class="bb-number">06</span><span class="bb-tag">Waterfall &amp; Nature</span>
+          <h3>Wat Banan Countryside</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Battambang%20countryside%20Cambodia.jpg" alt="Battambang countryside landscape" loading="lazy">
+          <p>The countryside around Battambang features rice fields, small villages, farms, and scenic roads. It is a pleasant area to explore outside the city.</p>
+          <div class="bb-more"><p>Consider a guided countryside trip to learn about local farming, traditional food production, and rural life.</p></div>
+        </article>
+        <article class="bb-card" data-category="activity">
+          <span class="bb-number">07</span><span class="bb-tag">Old Town</span>
+          <h3>Battambang Colonial Buildings</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Battambang%20colonial%20architecture.jpg" alt="Historic architecture in Battambang" loading="lazy">
+          <p>The town centre has historic shophouses and colonial-era architecture, especially around the river and central streets.</p>
+          <div class="bb-more"><p>Walking through the old town is a good way to discover local cafés, small shops, street art, and the city's architectural character.</p></div>
+        </article>
+        <article class="bb-card" data-category="nature">
+          <span class="bb-number">08</span><span class="bb-tag">Riverside Walk</span>
+          <h3>Sangker River</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sangker%20River%20Battambang%20Cambodia.jpg" alt="Sangker River in Battambang" loading="lazy">
+          <p>The Sangker River runs through Battambang and gives the city a relaxed riverside atmosphere. Its banks are part of everyday local life.</p>
+          <div class="bb-more"><p>Enjoy a walk near the river, visit nearby cafés, and see the city at a gentle pace.</p></div>
+        </article>
+      </div>
+      <p id="bbEmpty" class="bb-empty" hidden>No attractions found. Please try another search.</p>
+    </section>
+
+    <section id="culture" class="bb-section-block">
+      <p class="eyebrow">Local Experiences</p>
+      <h2>Culture, Food and Activities</h2>
+      <div class="bb-grid bb-experience-grid">
+        <article class="bb-card"><h3>Khmer Culture and Arts</h3><p>Discover local pagodas, traditional music, handmade crafts, and community arts programmes. Battambang has a lively creative scene.</p></article>
+        <article class="bb-card"><h3>Local Food</h3><p>Try Battambang's fresh produce, Khmer noodle dishes, grilled foods, local desserts, and seasonal fruit from markets and family-run restaurants.</p></article>
+        <article class="bb-card"><h3>Countryside Activities</h3><p>Explore rice fields and villages, visit local farms, take a countryside ride, and learn about traditional ways of life.</p></article>
+      </div>
+    </section>
+
+    <section id="itinerary" class="bb-section-block">
+      <p class="eyebrow">Travel Guide</p>
+      <h2>Recommended 3-Day Itinerary</h2>
+      <div class="bb-day"><span>DAY 01</span><div><h3>Explore Battambang City</h3><p>Walk around the old town, see the colonial-era buildings, visit the riverside, and discover local markets and cafés.</p></div></div>
+      <div class="bb-day"><span>DAY 02</span><div><h3>Temples and Countryside</h3><p>Visit Phnom Banan and Wat Ek Phnom, then enjoy the countryside scenery and local villages.</p></div></div>
+      <div class="bb-day"><span>DAY 03</span><div><h3>Phnom Sampeau and Local Arts</h3><p>Explore Phnom Sampeau, learn about the area's history, and check for a local arts or circus performance.</p></div></div>
+    </section>
+
+    <aside class="bb-panel bb-tips">
+      <h2>Travel Tips for Visitors</h2>
+      <ul>
+        <li>Bring drinking water, sunscreen, and comfortable walking shoes.</li>
+        <li>Dress respectfully when visiting pagodas and religious sites.</li>
+        <li>Use a local guide when visiting caves or unfamiliar countryside areas.</li>
+        <li>Check opening times and transport arrangements before travelling.</li>
+        <li>Ask permission before photographing local people.</li>
+        <li>Keep the environment clean and respect local communities.</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Discover Cambodia — Battambang travel guide. Check local access, prices and opening times before you travel.</span><a href="#top">Back to top</a></div></footer>
+</body>
+</html>

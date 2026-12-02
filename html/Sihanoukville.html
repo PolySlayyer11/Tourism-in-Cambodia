@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sihanoukville & the Islands | Discover Cambodia</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/Sihanoukville.css">
+  <script src="../java/Sihanoukville.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">Discover Cambodia</a>
+      <nav class="links">
+        <a href="../index.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#places">Places</a>
+        <a href="#itinerary">Itinerary</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-image" src="https://upload.wikimedia.org/wikipedia/commons/d/df/Otres_Beach_-_Sihanoukville.jpg" alt="Otres Beach in Sihanoukville">
+      <div class="hero-shade"></div>
+      <div class="hero-content wrap">
+        <p class="eyebrow">CAMBODIA • COASTAL ESCAPE</p>
+        <h1>Sihanoukville & the Islands</h1>
+        <p>Discover tropical beaches, clear waters, island life, and beautiful natural landscapes.</p>
+        <a class="hero-button" href="#places">Explore destinations</a>
+      </div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <p class="eyebrow">WELCOME TO THE COAST</p>
+      <h2>Discover Sihanoukville</h2>
+      <p class="intro">Sihanoukville, also known as Kampong Som, is a coastal destination in southwestern Cambodia. It is a starting point for visiting nearby islands such as Koh Rong and Koh Rong Sanloem. Visitors can enjoy beaches, seafood, boat trips, snorkeling, and relaxing seaside views.</p>
+    </section>
+
+    <section class="section wrap" id="places">
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPLORE THE AREA</p><h2>Popular places to visit</h2></div>
+        <span class="place-count" id="placeCount">8 places</span>
+      </div>
+
+      <div class="filters">
+        <input id="placeSearch" type="search" placeholder="Search destinations..." aria-label="Search destinations">
+        <select id="placeCategory" aria-label="Filter by category">
+          <option value="all">All categories</option>
+          <option value="beach">Beaches</option>
+          <option value="island">Islands</option>
+          <option value="nature">Nature & activities</option>
+        </select>
+      </div>
+
+      <div class="places-grid" id="placesGrid">
+        <article class="place-card" data-category="beach" data-name="Otres Beach">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Otres_Beach_-_Sihanoukville.jpg" alt="Otres Beach">
+          <div class="place-body"><span class="tag">Beach</span><h3>Otres Beach</h3><p>A quieter beach area known for its sandy shore and relaxed atmosphere.</p><p class="extra">Enjoy a seaside walk, watch the sunset, or relax at a beach café.</p><button class="read-more">Read more</button></div>
+        </article>
+
+        <article class="place-card" data-category="beach" data-name="Serendipity Beach">
+          <img src="https://cambodiatravel.com/images/2021/01/things-to-do-in-sihanoukville-explore-beaches.jpg" alt="Beaches of Sihanoukville including Serendipity Beach">
+          <div class="place-body"><span class="tag">Beach</span><h3>Serendipity Beach</h3><p>A popular coastal area close to restaurants, hotels, and boat services.</p><p class="extra">It is a convenient place to enjoy the sea and arrange island trips.</p><button class="read-more">Read more</button></div>
+        </article>
+
+        <article class="place-card" data-category="beach" data-name="Independence Beach">
+          <img src="https://cambodiatravel.com/images/2021/01/things-to-do-in-sihanoukville-explore-beaches.jpg" alt="Independence Beach area">
+          <div class="place-body"><span class="tag">Beach</span><h3>Independence Beach</h3><p>A coastal spot with a long sandy shoreline and views across the sea.</p><p class="extra">Visit for a peaceful walk and relaxing time by the water.</p><button class="read-more">Read more</button></div>
+        </article>
+
+        <article class="place-card" data-category="island" data-name="Koh Rong">
+          <img src="https://s3.ams.com.kh/infotainment/2023/02/Untitled-2-11.jpg" alt="Island scenery near Sihanoukville">
+          <div class="place-body"><span class="tag">Island</span><h3>Koh Rong</h3><p>A well-known island with tropical beaches, turquoise water, and forested areas.</p><p class="extra">Visitors can swim, relax on the beach, take boat trips, and explore island villages.</p><button class="read-more">Read more</button></div>
+        </article>
+
+        <article class="place-card" data-category="island" data-name="Koh Rong Sanloem">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Koh_Rong_Sanloem_seen_from_Sihanoukville.jpg" alt="Sea and islands near Koh Rong Sanloem">
+          <div class="place-body"><span class="tag">Island</span><h3>Koh Rong Sanloem</h3><p>An island getaway known for quiet beaches and a slower pace of life.</p><p class="extra">Saracen Bay and Sunset Beach are popular places to enjoy the island scenery.</p><button class="read-more">Read more</button></div>
+        </article>
+
+        <article class="place-card" data-category="island" data-name="Koh Ta Kiev">
+          <img src="https://s3.ams.com.kh/infotainment/2023/02/Untitled-2-11.jpg" alt="Tropical island coastline">
+          <div class="place-body"><span class="tag">Island</span><h3>Koh Ta Kiev</h3><p>A more natural island destination with beaches and forest surroundings.</p><p class="extra">It is suited to visitors who want a simple island escape and outdoor activities.</p><button class="read-more">Read more</button></div>
+        </article>
+
+        <article class="place-card" data-category="nature" data-name="Kbal Chhay Waterfall">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Kbal_Chhay_01.jpg" alt="Kbal Chhay Waterfall">
+          <div class="place-body"><span class="tag">Nature</span><h3>Kbal Chhay Waterfall</h3><p>A multi-level waterfall surrounded by trees and rocky landscapes.</p><p class="extra">It is a refreshing day-trip destination, especially during the rainy season when water flow is stronger.</p><button class="read-more">Read more</button></div>
+        </article>
+
+        <article class="place-card" data-category="nature" data-name="Snorkeling and Boat Trips">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Koh_Rong_Sanloem_seen_from_Sihanoukville.jpg" alt="Coastal water near the islands">
+          <div class="place-body"><span class="tag">Activities</span><h3>Snorkeling & Boat Trips</h3><p>Explore the sea around the islands with a guided boat trip.</p><p class="extra">Choose a reputable operator, check the weather, and use suitable safety equipment.</p><button class="read-more">Read more</button></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No destinations found. Try another search.</p>
+    </section>
+
+    <section class="section alt">
+      <div class="wrap">
+        <p class="eyebrow">LOCAL EXPERIENCES</p><h2>Food, culture & activities</h2>
+        <div class="info-grid">
+          <div><h3>Fresh seafood</h3><p>Try grilled fish, crab, squid, prawns, and other seafood at local restaurants and markets.</p></div>
+          <div><h3>Island life</h3><p>Take a ferry to nearby islands, enjoy the beaches, and experience a slower coastal lifestyle.</p></div>
+          <div><h3>Outdoor activities</h3><p>Swimming, snorkeling, kayaking, and boat trips are popular ways to explore the coast.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="itinerary">
+      <p class="eyebrow">PLAN YOUR VISIT</p><h2>Suggested 3-day itinerary</h2>
+      <div class="itinerary">
+        <div><b>Day 1</b><h3>Explore Sihanoukville</h3><p>Visit Otres Beach, Independence Beach, and the city’s seaside areas.</p></div>
+        <div><b>Day 2</b><h3>Visit the islands</h3><p>Take a boat to Koh Rong or Koh Rong Sanloem and enjoy the beaches.</p></div>
+        <div><b>Day 3</b><h3>Nature and relaxation</h3><p>Visit Kbal Chhay Waterfall or enjoy a final morning by the sea.</p></div>
+      </div>
+    </section>
+
+    <section class="section wrap tips">
+      <p class="eyebrow">TRAVEL SMART</p><h2>Travel tips</h2>
+      <ul>
+        <li>Check ferry schedules and sea conditions before travelling to the islands.</li>
+        <li>Bring sunscreen, drinking water, and comfortable footwear.</li>
+        <li>Keep beaches and natural areas clean; take your rubbish with you.</li>
+        <li>Confirm transport and accommodation prices before booking.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap"><p>© Discover Cambodia | Sihanoukville & the Islands</p><a href="#top">Back to top ↑</a><p class="credits">Photo credits and licences are listed in the project README.</p></div></footer>
+</body>
+</html>

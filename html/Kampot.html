@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kampot and Kep | Discover Cambodia</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/Kampot.css">
+  <script src="../java/Kampot.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="../index.html">Discover Cambodia</a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="../index.html">Home</a><a href="#about">About</a><a href="#attractions">Attractions</a><a href="#itinerary">Itinerary</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-img" src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Scenic_View_from_Bokor_Hill_Station_-_Near_Kampot_-_Cambodia_-_01_%2848529019777%29.jpg" alt="Scenic view from Bokor Hill Station near Kampot">
+    <div class="hero-overlay"></div>
+    <div class="wrap hero-content">
+      <p class="eyebrow">SOUTHERN CAMBODIA</p>
+      <h1>Discover Kampot and Kep</h1>
+      <p>Explore riverside scenery, pepper farms, mountain views, fresh seafood, and peaceful coastal islands.</p>
+      <a class="hero-link" href="#attractions">Explore places</a>
+    </div>
+  </section>
+
+  <section class="section wrap" id="about">
+    <p class="eyebrow">WELCOME TO THE SOUTH</p>
+    <h2>About Kampot and Kep</h2>
+    <p class="intro">Kampot is a relaxed riverside town known for its pepper farms, old-town architecture, and nearby Bokor Mountain. Kep is a quiet seaside destination famous for its crab market, coastal views, national park, and Rabbit Island (Koh Tonsay). The two destinations are close enough to explore on one trip.</p>
+    <div class="quick-facts">
+      <div><strong>Region</strong><span>Southwestern Cambodia</span></div>
+      <div><strong>Known for</strong><span>Pepper, river, crab, coast</span></div>
+      <div><strong>Suggested stay</strong><span>2–3 days</span></div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="attractions">
+    <div class="heading-row">
+      <div><p class="eyebrow">TOP DESTINATIONS</p><h2>Famous places to visit</h2></div>
+      <span id="resultCount" class="result-count">8 places</span>
+    </div>
+    <div class="controls">
+      <input id="placeSearch" type="search" placeholder="Search places..." aria-label="Search places">
+      <select id="placeFilter" aria-label="Filter by category">
+        <option value="all">All places</option>
+        <option value="kampot">Kampot</option>
+        <option value="kep">Kep</option>
+        <option value="nature">Nature</option>
+      </select>
+    </div>
+
+    <div class="cards" id="placeGrid">
+      <article class="place-card" data-area="kampot" data-search="bokor mountain national park">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Scenic_View_from_Bokor_Hill_Station_-_Near_Kampot_-_Cambodia_-_01_%2848529019777%29.jpg" alt="Mountain and coastal panorama from Bokor">
+        <div class="card-content"><span class="tag">Kampot</span><h3>Bokor Mountain</h3><p>Enjoy cool mountain air, forest scenery, and wide views over the coast from Bokor National Park.</p><p class="more">Visitors can also see historic hill-station buildings and nearby natural attractions. Check road and weather conditions before travelling.</p><button class="more-btn" type="button">Read more</button></div>
+      </article>
+
+      <article class="place-card" data-area="kampot" data-search="kampot pepper farms la plantation">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/03-La_Plantation_Pepper_Farm%2C_Kampot_Province-nX-12.jpg" alt="Pepper farm at La Plantation in Kampot">
+        <div class="card-content"><span class="tag">Kampot</span><h3>Kampot Pepper Farms</h3><p>Learn how Kampot pepper is grown and discover the region’s famous agricultural product.</p><p class="more">Some farms offer guided visits and tastings. Ask about visiting hours and tour arrangements before you go.</p><button class="more-btn" type="button">Read more</button></div>
+      </article>
+
+      <article class="place-card" data-area="kampot" data-search="teuk chhou rapids waterfall river">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kampot_Cambodia.jpg" alt="Kampot countryside and river scenery">
+        <div class="card-content"><span class="tag">Kampot</span><h3>Teuk Chhou Rapids</h3><p>A popular natural area where visitors can relax beside flowing water and enjoy the green surroundings.</p><p class="more">Water levels and swimming conditions change with the season. Follow local safety advice and avoid strong currents.</p><button class="more-btn" type="button">Read more</button></div>
+      </article>
+
+      <article class="place-card" data-area="kampot" data-search="kampot riverside old town">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_Boat_along_Kampot_River_-_Kampot_-_Cambodia_%2848528860111%29.jpg" alt="Sunset boat on the Kampot River">
+        <div class="card-content"><span class="tag">Kampot</span><h3>Kampot Riverside</h3><p>Walk beside the river, admire the old-town atmosphere, and enjoy sunset views from the waterfront.</p><p class="more">The riverside is a relaxing place for cafés, local food, and evening boat trips.</p><button class="more-btn" type="button">Read more</button></div>
+      </article>
+
+      <article class="place-card" data-area="kep" data-search="kep crab market seafood">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/06-Kep_Crab_Market_Cambodia-nX-12.jpg" alt="Kep Crab Market">
+        <div class="card-content"><span class="tag">Kep</span><h3>Kep Crab Market</h3><p>Visit the seaside market known for fresh crab and seafood, often served with Kampot green pepper.</p><p class="more">Explore the stalls, watch the fishing activity, and choose a nearby restaurant for a seafood meal.</p><button class="more-btn" type="button">Read more</button></div>
+      </article>
+
+      <article class="place-card" data-area="kep" data-search="kep national park jungle trail">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kep_National_Park.jpg" alt="Green forest trail in Kep National Park">
+        <div class="card-content"><span class="tag">Kep</span><h3>Kep National Park</h3><p>Explore forest trails, tropical plants, and viewpoints overlooking the coastline.</p><p class="more">Start early to avoid the midday heat, bring water, and stay on marked trails.</p><button class="more-btn" type="button">Read more</button></div>
+      </article>
+
+      <article class="place-card" data-area="kep" data-search="koh tonsay rabbit island beach">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rabbit_Island.JPG" alt="Rabbit Island, Koh Tonsay">
+        <div class="card-content"><span class="tag">Kep</span><h3>Koh Tonsay (Rabbit Island)</h3><p>A small island near Kep with sandy shores and a quiet atmosphere for a day trip.</p><p class="more">Boats depart from the Kep area. Confirm departure times, return arrangements, and sea conditions locally.</p><button class="more-btn" type="button">Read more</button></div>
+      </article>
+
+      <article class="place-card" data-area="nature" data-search="phnom chhngok cave temple">
+        <img src="https://visitcambodia.info/wp-content/uploads/2024/01/phnom-chhngok-cave-temple.jpg" alt="Phnom Chhngok Cave Temple">
+        <div class="card-content"><span class="tag">Nature & history</span><h3>Phnom Chhngok Cave Temple</h3><p>Discover a historic brick shrine set inside a limestone cave near Kampot.</p><p class="more">The cave combines natural rock formations with cultural heritage. Wear shoes with good grip and take care on uneven surfaces.</p><button class="more-btn" type="button">Read more</button></div>
+      </article>
+    </div>
+    <p id="noResults" class="no-results" hidden>No places found. Try another search.</p>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <p class="eyebrow">LOCAL EXPERIENCES</p><h2>Culture, food and activities</h2>
+      <div class="experience-grid">
+        <article><h3>Kampot pepper</h3><p>Try dishes seasoned with locally grown pepper and learn about pepper farming.</p></article>
+        <article><h3>Kep seafood</h3><p>Enjoy fresh crab, fish, squid, and other seafood at the seaside market area.</p></article>
+        <article><h3>River activities</h3><p>Enjoy a river cruise, kayaking, or a quiet walk along the Kampot waterfront.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="itinerary">
+    <p class="eyebrow">PLAN YOUR TRIP</p><h2>Suggested 3-day itinerary</h2>
+    <div class="itinerary">
+      <article><b>Day 1</b><h3>Explore Kampot</h3><p>Visit the old town, walk along the river, and enjoy a sunset boat trip.</p></article>
+      <article><b>Day 2</b><h3>Mountain and pepper farm</h3><p>Explore Bokor Mountain and visit a Kampot pepper farm.</p></article>
+      <article><b>Day 3</b><h3>Discover Kep</h3><p>Visit Kep Crab Market, explore the national park, or take a boat to Koh Tonsay.</p></article>
+    </div>
+  </section>
+
+  <section class="section wrap tips">
+    <p class="eyebrow">TRAVEL SMART</p><h2>Travel tips</h2>
+    <ul><li>Bring drinking water, sunscreen, and comfortable walking shoes.</li><li>Check weather and road conditions before visiting Bokor Mountain.</li><li>Confirm boat schedules and return times before travelling to Koh Tonsay.</li><li>Respect local communities and keep natural areas clean.</li></ul>
+  </section>
+</main>
+
+<footer class="footer"><div class="wrap"><p>© Discover Cambodia | Kampot and Kep</p><a href="#top">Back to top ↑</a><small>Photo credits and image links are listed in README.txt.</small></div></footer>
+</body>
+</html>

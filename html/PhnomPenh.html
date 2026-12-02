@@ -1,339 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Phnom Penh — Discover Cambodia</title>
-    <link rel="stylesheet" href="../style.css">
-    <link rel="stylesheet" href="../css/PhnomPenh.css">
-    <script src="../java/PhnomPenh.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phnom Penh — Discover Cambodia</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/PhnomPenh.css">
+  <script src="../java/PhnomPenh.js" defer></script>
 </head>
 <body>
-
 <header class="top">
-    <div class="wrap">
-        <a class="brand" href="../index.html">Discover Cambodia</a>
-        <nav class="links" aria-label="Sections">
-            <a href="../index.html">Home</a>
-            <a href="#phnom-penh">Overview</a>
-            <a href="#attractions">Attractions</a>
-            <a href="#culture">Culture &amp; Food</a>
-            <a href="#itinerary">Itinerary</a>
-        </nav>
-    </div>
+  <div class="wrap">
+    <a class="brand" href="../index.html">Discover Cambodia</a>
+    <nav class="links" aria-label="Sections">
+      <a href="../index.html">Home</a>
+      <a href="#phnom-penh">Overview</a>
+      <a href="#attractions">Attractions</a>
+      <a href="#culture">Culture &amp; Food</a>
+      <a href="#itinerary">Itinerary</a>
+    </nav>
+  </div>
 </header>
 
 <main id="top">
-<!-- =========================================
-     PHNOM PENH TOURISM SECTION
-========================================= -->
-<section id="phnom-penh" class="phnom-section">
-    <div class="wrap">
-
-        <!-- Section Header -->
-        <div class="phnom-header">
-            <p class="eyebrow">Explore Cambodia</p>
-            <h1>Discover Phnom Penh</h1>
-            <p class="phnom-intro">
-                Phnom Penh is the capital city of Cambodia. It is known
-                for its royal landmarks, historical museums, Buddhist
-                temples, traditional markets, riverside views, and
-                delicious Khmer food.
-            </p>
-        </div>
-
-        <!-- About Phnom Penh -->
-        <div class="phnom-about">
-            <div class="phnom-about-text">
-                <h3>About Phnom Penh</h3>
-                <p>
-                    Phnom Penh is located in the south-central part of
-                    Cambodia, at the meeting point of the Mekong,
-                    Tonlé Sap, and Bassac rivers. It is the country's
-                    political, economic, and cultural center.
-                </p>
-                <p>
-                    Visitors can explore the Royal Palace, learn about
-                    Cambodian history at museums, visit Buddhist temples,
-                    shop at traditional markets, and enjoy the lively
-                    atmosphere along the riverside.
-                </p>
-                <p>
-                    Phnom Penh offers a combination of traditional Khmer
-                    heritage and modern city life, making it an important
-                    destination for visitors to Cambodia.
-                </p>
-            </div>
-
-            <div class="phnom-about-info">
-                <h3>Quick Information</h3>
-                <ul>
-                    <li><strong>Country:</strong> Cambodia</li>
-                    <li><strong>Region:</strong> South-central Cambodia</li>
-                    <li><strong>Status:</strong> Capital city</li>
-                    <li><strong>Famous for:</strong> Royal Palace and history</li>
-                    <li><strong>Language:</strong> Khmer</li>
-                    <li><strong>Currency:</strong> Cambodian Riel (KHR) and US Dollar (USD)</li>
-                    <li><strong>Best season:</strong> November - February</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Tourist Attractions -->
-        <div id="attractions" class="phnom-attractions">
-            <p class="eyebrow">Top Attractions</p>
-            <h3>Famous Places to Visit</h3>
-
-            <!-- Search and Filter -->
-            <div class="phnom-controls">
-                <input type="text" id="phnomSearch"
-                       placeholder="Search tourist attractions..."
-                       aria-label="Search attractions">
-                <select id="phnomCategory" aria-label="Filter attractions">
-                    <option value="all">All Attractions</option>
-                    <option value="history">Historical Places</option>
-                    <option value="culture">Culture and Religion</option>
-                    <option value="market">Markets</option>
-                    <option value="nature">Nature and Relaxation</option>
-                </select>
-            </div>
-
-            <p id="phnomResult" class="phnom-result">Showing all attractions</p>
-
-            <!-- Attraction Cards -->
-            <div class="phnom-grid" id="phnomGrid">
-
-                <!-- 1. Royal Palace -->
-                <article class="phnom-card" data-category="history">
-                    <span class="phnom-number">01</span>
-                    <span class="phnom-tag">Royal Landmark</span>
-                    <h4>Royal Palace</h4>
-                    <p>
-                        The Royal Palace is one of Phnom Penh's most famous
-                        landmarks and the official residence of the King
-                        of Cambodia. It is known for its beautiful Khmer
-                        architecture and golden roofs.
-                    </p>
-                    <div class="phnom-details">
-                        <p>
-                            The palace complex includes several buildings,
-                            gardens, and ceremonial spaces. Visitors can
-                            explore the areas open to the public and learn
-                            about Cambodia's royal heritage. Opening areas
-                            and visitor rules may change, so check before visiting.
-                        </p>
-                    </div>
-                    <button class="phnom-read-btn" type="button" aria-expanded="false">Read More</button>
-                </article>
-
-                <!-- 2. Silver Pagoda -->
-                <article class="phnom-card" data-category="culture">
-                    <span class="phnom-number">02</span>
-                    <span class="phnom-tag">Buddhist Heritage</span>
-                    <h4>Silver Pagoda</h4>
-                    <p>
-                        The Silver Pagoda is located within the Royal Palace
-                        complex. It is an important religious site known
-                        for its valuable Buddha statues and decorative art.
-                    </p>
-                    <div class="phnom-details">
-                        <p>
-                            The pagoda is named after the silver tiles that
-                            cover its floor. It preserves important examples
-                            of Cambodian Buddhist art and royal religious
-                            heritage. Visitors should dress respectfully.
-                        </p>
-                    </div>
-                    <button class="phnom-read-btn" type="button" aria-expanded="false">Read More</button>
-                </article>
-
-                <!-- 3. Wat Phnom -->
-                <article class="phnom-card" data-category="culture">
-                    <span class="phnom-number">03</span>
-                    <span class="phnom-tag">Historic Temple</span>
-                    <h4>Wat Phnom</h4>
-                    <p>
-                        Wat Phnom is a well-known Buddhist temple built on
-                        a small hill in the city. It is closely connected
-                        with the traditional founding story of Phnom Penh.
-                    </p>
-                    <div class="phnom-details">
-                        <p>
-                            The temple is an important place of worship and
-                            a familiar landmark for local residents. Visitors
-                            can see religious decorations, explore the grounds,
-                            and enjoy the green space around the hill.
-                        </p>
-                    </div>
-                    <button class="phnom-read-btn" type="button" aria-expanded="false">Read More</button>
-                </article>
-
-                <!-- 4. Tuol Sleng Genocide Museum -->
-                <article class="phnom-card" data-category="history">
-                    <span class="phnom-number">04</span>
-                    <span class="phnom-tag">Historical Museum</span>
-                    <h4>Tuol Sleng Genocide Museum</h4>
-                    <p>
-                        Tuol Sleng Genocide Museum preserves the history
-                        of the Khmer Rouge period. The site was formerly
-                        Security Prison 21 (S-21).
-                    </p>
-                    <div class="phnom-details">
-                        <p>
-                            The museum documents the imprisonment and suffering
-                            of people during the Democratic Kampuchea period.
-                            It is a solemn memorial and educational site.
-                            Visitors should approach the museum with respect.
-                        </p>
-                    </div>
-                    <button class="phnom-read-btn" type="button" aria-expanded="false">Read More</button>
-                </article>
-
-                <!-- 5. Central Market -->
-                <article class="phnom-card" data-category="market">
-                    <span class="phnom-number">05</span>
-                    <span class="phnom-tag">Shopping and Market</span>
-                    <h4>Central Market</h4>
-                    <p>
-                        Central Market, also known as Phsar Thmey, is a
-                        popular shopping destination with a distinctive
-                        domed Art Deco building.
-                    </p>
-                    <div class="phnom-details">
-                        <p>
-                            Visitors can browse stalls selling clothing,
-                            jewelry, souvenirs, accessories, household goods,
-                            and local products. It is a lively place to
-                            experience everyday city life.
-                        </p>
-                    </div>
-                    <button class="phnom-read-btn" type="button" aria-expanded="false">Read More</button>
-                </article>
-
-                <!-- 6. Riverside -->
-                <article class="phnom-card" data-category="nature">
-                    <span class="phnom-number">06</span>
-                    <span class="phnom-tag">Relaxation</span>
-                    <h4>Phnom Penh Riverside</h4>
-                    <p>
-                        Phnom Penh Riverside, around Sisowath Quay, is a
-                        popular area for walking, relaxing, and enjoying
-                        views of the Tonlé Sap and Mekong rivers.
-                    </p>
-                    <div class="phnom-details">
-                        <p>
-                            The riverside area has cafés, restaurants,
-                            public spaces, and views of boats on the river.
-                            It is especially lively in the late afternoon
-                            and evening.
-                        </p>
-                    </div>
-                    <button class="phnom-read-btn" type="button" aria-expanded="false">Read More</button>
-                </article>
-
-            </div>
-
-            <p id="phnomEmpty" class="phnom-empty" hidden>
-                No attractions found. Please try another search.
-            </p>
-        </div>
-
-        <!-- Culture and Food -->
-        <div id="culture" class="phnom-culture">
-            <p class="eyebrow">Local Experiences</p>
-            <h3>Culture, Food and Activities</h3>
-            <div class="phnom-grid phnom-experience-grid">
-                <article class="phnom-card">
-                    <h4>Khmer Traditional Culture</h4>
-                    <p>
-                        Discover Cambodian traditions through Apsara dance,
-                        Khmer music, traditional clothing, Buddhist pagodas,
-                        and cultural celebrations.
-                    </p>
-                </article>
-                <article class="phnom-card">
-                    <h4>Traditional Khmer Food</h4>
-                    <p>
-                        Try fish amok, beef lok lak, nom banh chok,
-                        kuy teav, and other Cambodian dishes at local
-                        restaurants and food stalls.
-                    </p>
-                </article>
-                <article class="phnom-card">
-                    <h4>Local Markets</h4>
-                    <p>
-                        Explore Central Market, Russian Market, and local
-                        shopping areas to find handicrafts, souvenirs,
-                        clothing, and Cambodian products.
-                    </p>
-                </article>
-            </div>
-        </div>
-
-        <!-- Travel Itinerary -->
-        <div id="itinerary" class="phnom-itinerary">
-            <p class="eyebrow">Travel Guide</p>
-            <h3>Recommended 3-Day Itinerary</h3>
-
-            <div class="phnom-day">
-                <span>DAY 01</span>
-                <div>
-                    <h4>Explore Royal and Religious Heritage</h4>
-                    <p>
-                        Visit the Royal Palace and Silver Pagoda, then
-                        explore Wat Phnom and nearby historic areas.
-                    </p>
-                </div>
-            </div>
-
-            <div class="phnom-day">
-                <span>DAY 02</span>
-                <div>
-                    <h4>Learn About Cambodian History</h4>
-                    <p>
-                        Visit Tuol Sleng Genocide Museum and take time
-                        to learn about this important and tragic period
-                        in Cambodia's history.
-                    </p>
-                </div>
-            </div>
-
-            <div class="phnom-day">
-                <span>DAY 03</span>
-                <div>
-                    <h4>Shopping and Riverside Relaxation</h4>
-                    <p>
-                        Explore Central Market or Russian Market, try
-                        Khmer food, and enjoy an evening walk along
-                        Phnom Penh Riverside.
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Travel Tips -->
-        <div class="phnom-tips">
-            <h3>Travel Tips for Visitors</h3>
-            <ul>
-                <li>Wear comfortable clothes and walking shoes.</li>
-                <li>Dress respectfully when visiting temples and the Royal Palace.</li>
-                <li>Bring drinking water and sun protection.</li>
-                <li>Keep personal belongings secure in crowded places.</li>
-                <li>Ask permission before photographing people or religious activities.</li>
-                <li>Check museum and attraction opening hours before visiting.</li>
-            </ul>
-        </div>
-
+<section id="phnom-penh" class="pp-section">
+  <div class="wrap">
+    <div class="pp-header">
+      <p class="eyebrow">Explore Cambodia</p>
+      <h1>Discover Phnom Penh</h1>
+      <p class="pp-intro">Phnom Penh is the capital city of Cambodia. Located where the Mekong, Tonlé Sap, and Bassac rivers meet, the city is known for its royal architecture, lively markets, riverside views, museums, and rich history.</p>
     </div>
+
+    <figure class="pp-hero">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Phnom%20Penh%20royal%20palace%20-%20panoramio.jpg" alt="Royal Palace in Phnom Penh" fetchpriority="high">
+      <figcaption>Royal Palace, Phnom Penh</figcaption>
+    </figure>
+
+    <div class="pp-about">
+      <div class="pp-panel">
+        <h2>About Phnom Penh</h2>
+        <p>Phnom Penh is Cambodia's political, economic, and cultural centre. The city combines traditional Khmer architecture with French colonial buildings and modern development.</p>
+        <p>Visitors can explore the Royal Palace, learn about Cambodia's history at museums and memorial sites, shop at traditional markets, and enjoy food along the riverside.</p>
+        <p>The riverfront is a popular place to walk, watch the sunset, and experience everyday city life.</p>
+      </div>
+      <aside class="pp-panel pp-facts">
+        <h2>Quick Information</h2>
+        <ul>
+          <li><strong>Country:</strong> Cambodia</li>
+          <li><strong>Role:</strong> Capital city</li>
+          <li><strong>Region:</strong> Southern-central Cambodia</li>
+          <li><strong>Famous for:</strong> Royal Palace and riverside</li>
+          <li><strong>Language:</strong> Khmer</li>
+          <li><strong>Currency:</strong> Cambodian Riel (KHR)</li>
+          <li><strong>Best season:</strong> November–February</li>
+        </ul>
+      </aside>
+    </div>
+
+    <section id="attractions" class="pp-section-block">
+      <p class="eyebrow">Top Attractions</p>
+      <h2>Famous Places to Visit</h2>
+      <div class="pp-controls">
+        <input id="ppSearch" type="search" placeholder="Search tourist attractions..." aria-label="Search attractions">
+        <select id="ppCategory" aria-label="Filter attractions">
+          <option value="all">All Attractions</option>
+          <option value="history">History &amp; Museums</option>
+          <option value="temple">Temples &amp; Landmarks</option>
+          <option value="market">Markets &amp; Shopping</option>
+          <option value="nature">Riverside &amp; Parks</option>
+        </select>
+      </div>
+      <p id="ppResult" class="pp-result" aria-live="polite">Showing all attractions</p>
+      <div class="pp-grid" id="ppGrid">
+        <article class="pp-card" data-category="temple">
+          <span class="pp-number">01</span><span class="pp-tag">Royal Landmark</span>
+          <h3>Royal Palace</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Phnom%20Penh%20royal%20palace%20-%20panoramio.jpg" alt="Royal Palace buildings" loading="lazy">
+          <p>The Royal Palace is the official residence of the King of Cambodia. Its golden roofs, decorated halls, and beautiful gardens show traditional Khmer design.</p>
+          <div class="pp-more"><p>Visitors can see important palace buildings and learn about Cambodia's monarchy. Please follow visitor rules and dress respectfully.</p></div>
+        </article>
+        <article class="pp-card" data-category="temple">
+          <span class="pp-number">02</span><span class="pp-tag">Sacred Architecture</span>
+          <h3>Silver Pagoda</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Phnom%20Penh%20Royal%20Palace%20Silver%20Pagoda.jpg" alt="Silver Pagoda in Phnom Penh" loading="lazy">
+          <p>The Silver Pagoda is located within the Royal Palace complex. It is known for its precious Buddha images and detailed decorations.</p>
+          <div class="pp-more"><p>The pagoda is an important religious and cultural site. Visitors should keep a quiet and respectful manner while exploring.</p></div>
+        </article>
+        <article class="pp-card" data-category="temple">
+          <span class="pp-number">03</span><span class="pp-tag">Historic Temple</span>
+          <h3>Wat Phnom</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Phnom%20Penh%20Wat%20Phnom%2005.jpg" alt="Wat Phnom temple" loading="lazy">
+          <p>Wat Phnom is a historic Buddhist temple on a small hill. It is closely connected with the traditional story of the founding of Phnom Penh.</p>
+          <div class="pp-more"><p>The temple grounds offer a peaceful break from the busy streets and are visited by both local people and tourists.</p></div>
+        </article>
+        <article class="pp-card" data-category="history">
+          <span class="pp-number">04</span><span class="pp-tag">History Museum</span>
+          <h3>Tuol Sleng Genocide Museum</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tuol%20Sleng%203.jpg" alt="Tuol Sleng Genocide Museum" loading="lazy">
+          <p>Tuol Sleng is a museum that documents the tragic history of the Khmer Rouge period. It preserves evidence and stories of victims.</p>
+          <div class="pp-more"><p>This is a serious memorial site. Visitors should allow time to reflect and behave respectfully throughout the visit.</p></div>
+        </article>
+        <article class="pp-card" data-category="market">
+          <span class="pp-number">05</span><span class="pp-tag">Historic Market</span>
+          <h3>Central Market (Phsar Thmey)</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/360%C2%B0%20Phnom%20Penh%20%28Central%20Market%202022%29.jpg" alt="Central Market in Phnom Penh" loading="lazy">
+          <p>Central Market is a famous city landmark with a distinctive art-deco style building. Inside, visitors can find jewellery, clothes, souvenirs, and food.</p>
+          <div class="pp-more"><p>Explore the central hall and surrounding stalls. Comparing prices politely is common when shopping in many market areas.</p></div>
+        </article>
+        <article class="pp-card" data-category="temple">
+          <span class="pp-number">06</span><span class="pp-tag">National Culture</span>
+          <h3>National Museum of Cambodia</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/National%20Museum%20of%20Cambodia%20Phnom%20Penh.jpg" alt="National Museum of Cambodia" loading="lazy">
+          <p>The National Museum displays Khmer art and archaeological objects, including sculptures from different periods of Cambodian history.</p>
+          <div class="pp-more"><p>The museum is a useful place to learn about Khmer craftsmanship, religion, and the development of Cambodian art.</p></div>
+        </article>
+        <article class="pp-card" data-category="temple">
+          <span class="pp-number">07</span><span class="pp-tag">City Monument</span>
+          <h3>Independence Monument</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/02-Independence%20Monument%20Phnom%20Penh-nX-3.jpg" alt="Independence Monument" loading="lazy">
+          <p>The Independence Monument commemorates Cambodia's independence. Its lotus-shaped design is inspired by traditional Khmer architecture.</p>
+          <div class="pp-more"><p>The monument stands at a major city intersection and is especially striking when illuminated at night.</p></div>
+        </article>
+        <article class="pp-card" data-category="nature">
+          <span class="pp-number">08</span><span class="pp-tag">Riverfront Walk</span>
+          <h3>Sisowath Quay (Riverside)</h3>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2016%20Phnom%20Penh%2C%20Promenada%20przy%20rzece%20w%20centrum%20miasta.jpg" alt="Phnom Penh riverside promenade" loading="lazy">
+          <p>Sisowath Quay runs beside the Tonlé Sap and Mekong rivers. It is a popular place for walking, relaxing, cafés, and river views.</p>
+          <div class="pp-more"><p>Visit in the late afternoon or evening to enjoy the cooler air and watch the busy riverfront atmosphere.</p></div>
+        </article>
+      </div>
+      <p id="ppEmpty" class="pp-empty" hidden>No attractions found. Please try another search.</p>
+    </section>
+
+    <section id="culture" class="pp-section-block">
+      <p class="eyebrow">Local Experiences</p>
+      <h2>Culture, Food and Activities</h2>
+      <div class="pp-grid pp-experience-grid">
+        <article class="pp-card"><h3>Khmer Culture</h3><p>Discover traditional Khmer dance, music, handicrafts, pagodas, and the city's mix of historic and modern architecture.</p></article>
+        <article class="pp-card"><h3>Traditional Khmer Food</h3><p>Try fish amok, beef lok lak, kuy teav noodle soup, nom banh chok, and Cambodian desserts at local restaurants and markets.</p></article>
+        <article class="pp-card"><h3>Markets and Shopping</h3><p>Explore Central Market, Russian Market, and the Phnom Penh Night Market for souvenirs, clothing, crafts, and street food.</p></article>
+      </div>
+    </section>
+
+    <section id="itinerary" class="pp-section-block">
+      <p class="eyebrow">Travel Guide</p>
+      <h2>Recommended 3-Day Itinerary</h2>
+      <div class="pp-day"><span>DAY 01</span><div><h3>Royal Phnom Penh</h3><p>Visit the Royal Palace and Silver Pagoda, explore the National Museum, then walk along Sisowath Quay in the evening.</p></div></div>
+      <div class="pp-day"><span>DAY 02</span><div><h3>History and Landmarks</h3><p>Visit Wat Phnom and the Independence Monument. Spend time at Tuol Sleng Genocide Museum to learn about Cambodia's difficult past.</p></div></div>
+      <div class="pp-day"><span>DAY 03</span><div><h3>Markets and City Life</h3><p>Explore Central Market or Russian Market, taste local food, shop for souvenirs, and enjoy the riverside at sunset.</p></div></div>
+    </section>
+
+    <aside class="pp-panel pp-tips">
+      <h2>Travel Tips for Visitors</h2>
+      <ul>
+        <li>Wear respectful clothing when visiting temples and the Royal Palace.</li>
+        <li>Bring water, sunscreen, and comfortable walking shoes.</li>
+        <li>Use a trusted tuk-tuk or ride-hailing service to travel around the city.</li>
+        <li>Keep valuables secure in busy markets and crowded areas.</li>
+        <li>Check opening hours, ticket prices, and visitor rules before visiting museums.</li>
+        <li>Be respectful and sensitive at memorial and genocide-history sites.</li>
+      </ul>
+    </aside>
+  </div>
 </section>
 </main>
 
-<footer>
-    <div class="wrap">
-        <span>Discover Cambodia — Phnom Penh travel guide. Check prices, entry rules and opening times before you travel.</span>
-        <a href="#top">Back to top</a>
-    </div>
-</footer>
-
+<footer><div class="wrap"><span>Discover Cambodia — Phnom Penh travel guide. Check prices, entry rules and opening times before you travel.</span><a href="#top">Back to top</a></div></footer>
 </body>
 </html>

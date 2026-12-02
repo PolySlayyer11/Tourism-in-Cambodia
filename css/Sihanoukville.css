@@ -1,0 +1,60 @@
+/* Sihanoukville destination page */
+:root{--coast:#087e8b;--deep:#063b4c;--sand:#f5efe3;--ink:#17313a;--muted:#64777d;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:inherit}
+.wrap{width:min(1120px,92%);margin:auto}
+.top{background:#fff;border-bottom:1px solid #e7eeee;position:relative;z-index:2}
+.top-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px 0}
+.brand{text-decoration:none;font-weight:800;color:var(--deep);font-size:1.25rem}
+.links{display:flex;gap:22px;flex-wrap:wrap}
+.links a{text-decoration:none;color:#36535b;font-weight:600}
+.links a:hover{color:var(--coast)}
+.hero{height:540px;position:relative;display:flex;align-items:center;overflow:hidden;background:#123f4a}
+.hero-image,.hero-shade{position:absolute;inset:0;width:100%;height:100%}
+.hero-image{object-fit:cover;object-position:center 55%}
+.hero-shade{background:linear-gradient(90deg,rgba(2,29,38,.78),rgba(2,29,38,.18))}
+.hero-content{position:relative;color:#fff;padding:70px 0}
+.eyebrow{font-size:.76rem;letter-spacing:.16em;font-weight:800;color:var(--coast);margin:0 0 8px}
+.hero .eyebrow{color:#a9edf0}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.08;max-width:750px;margin-bottom:18px}
+.hero-content>p:not(.eyebrow){font-size:1.15rem;max-width:610px}
+.hero-button{display:inline-block;margin-top:14px;background:#fff;color:var(--deep);padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:800}
+.section{padding-top:68px;padding-bottom:68px}
+h2{font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.2;margin-bottom:18px;color:var(--deep)}
+.intro{max-width:850px;color:#536970;font-size:1.06rem}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:18px}
+.place-count{color:var(--muted);font-weight:700}
+.filters{display:flex;gap:12px;margin:24px 0}
+.filters input,.filters select{padding:12px 14px;border:1px solid #cbd9dc;border-radius:10px;font:inherit;background:#fff}
+.filters input{flex:1;min-width:180px}
+.places-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.place-card{border:1px solid #e3ebec;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 24px rgba(12,52,60,.06);transition:transform .2s,box-shadow .2s}
+.place-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(12,52,60,.12)}
+.place-card>img{width:100%;height:220px;object-fit:cover;display:block;background:#e8f0ef}
+.place-body{padding:19px}
+.tag{display:inline-block;color:#087e8b;background:#e3f5f4;border-radius:30px;padding:3px 10px;font-size:.75rem;font-weight:800}
+.place-body h3{margin:10px 0 7px;color:var(--deep)}
+.place-body p{color:#63767b;margin-bottom:10px}
+.place-body .extra{display:none}
+.place-card.expanded .extra{display:block}
+.read-more{border:0;background:none;color:var(--coast);font:inherit;font-weight:800;padding:0;cursor:pointer}
+.no-results{padding:22px;text-align:center;color:var(--muted)}
+.alt{background:var(--sand)}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info-grid>div,.itinerary>div{background:#fff;border-radius:14px;padding:22px;border:1px solid #e6e5df}
+.info-grid h3,.itinerary h3{color:var(--deep);margin-bottom:8px}
+.info-grid p,.itinerary p{margin:0;color:#63767b}
+.itinerary{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:25px}
+.itinerary b{color:var(--coast);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.tips ul{padding-left:22px;color:#536970}
+.tips li{margin:8px 0}
+.site-footer{background:var(--deep);color:#eaf6f6;padding:28px 0}
+.site-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.site-footer p{margin:0}
+.site-footer a{color:#fff}
+.credits{width:100%;font-size:.8rem;color:#b8d0d3}
+@media(max-width:850px){.places-grid{grid-template-columns:repeat(2,1fr)}.info-grid,.itinerary{grid-template-columns:1fr 1fr}.hero{height:480px}}
+@media(max-width:580px){.top-inner{align-items:flex-start;flex-direction:column}.links{gap:14px}.hero{height:470px}.hero-content{padding:45px 0}.places-grid,.info-grid,.itinerary{grid-template-columns:1fr}.filters{flex-direction:column}.place-card>img{height:230px}.section{padding-top:48px;padding-bottom:48px}}
