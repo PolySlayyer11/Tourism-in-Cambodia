@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siem Reap — Discover Cambodia</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/SiemReap.css">
+    <script src="../java/SiemReap.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+    <div class="wrap">
+        <a class="brand" href="../index.html">Discover Cambodia</a>
+        <nav class="links" aria-label="Sections">
+            <a href="../index.html">Home</a>
+            <a href="#siem-reap">Overview</a>
+            <a href="#attractions">Attractions</a>
+            <a href="#culture">Culture &amp; Food</a>
+            <a href="#itinerary">Itinerary</a>
+        </nav>
+    </div>
+</header>
+
+<main id="top">
+<!-- =========================================
+     SIEM REAP TOURISM SECTION
+========================================= -->
+
+<section id="siem-reap" class="siem-section">
+    <div class="wrap">
+
+        <!-- Section Header -->
+        <div class="siem-header">
+            <p class="eyebrow">Explore Cambodia</p>
+            <h1>Discover Siem Reap</h1>
+            <p class="siem-intro">
+                Siem Reap is one of the most popular tourist
+                destinations in Cambodia. It is famous for its
+                ancient temples, beautiful culture, traditional
+                villages, local markets, and the magnificent
+                Angkor Wat.
+            </p>
+        </div>
+
+        <!-- About Siem Reap -->
+        <div class="siem-about">
+
+            <div class="siem-about-text">
+                <h3>About Siem Reap</h3>
+
+                <p>
+                    Siem Reap is located in northwestern Cambodia.
+                    It is the gateway to Angkor Archaeological Park,
+                    which contains many ancient temples built
+                    during the Khmer Empire.
+                </p>
+
+                <p>
+                    Visitors can explore historical sites,
+                    experience traditional Khmer culture,
+                    enjoy local food, visit floating villages,
+                    and discover the lifestyle of Cambodian people.
+                </p>
+
+                <p>
+                    Siem Reap is an important destination for
+                    learning about Cambodian history, architecture,
+                    religion, and cultural heritage.
+                </p>
+            </div>
+
+            <div class="siem-about-info">
+                <h3>Quick Information</h3>
+
+                <ul>
+                    <li><strong>Country:</strong> Cambodia</li>
+                    <li><strong>Region:</strong> Northwestern Cambodia</li>
+                    <li><strong>Province:</strong> Siem Reap</li>
+                    <li><strong>Famous for:</strong> Angkor Wat</li>
+                    <li><strong>Language:</strong> Khmer</li>
+                    <li><strong>Currency:</strong> Cambodian Riel (KHR)</li>
+                    <li><strong>Best season:</strong> November - March</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Tourist Attractions -->
+        <div id="attractions" class="siem-attractions">
+
+            <p class="eyebrow">Top Attractions</p>
+            <h3>Famous Places to Visit</h3>
+
+            <!-- Search and Filter -->
+            <div class="siem-controls">
+
+                <input
+                    type="text"
+                    id="siemSearch"
+                    placeholder="Search tourist attractions..."
+                    aria-label="Search attractions"
+                >
+
+                <select
+                    id="siemCategory"
+                    aria-label="Filter attractions"
+                >
+                    <option value="all">All Attractions</option>
+                    <option value="temple">Temples</option>
+                    <option value="nature">Nature</option>
+                    <option value="entertainment">Entertainment</option>
+                </select>
+
+            </div>
+
+            <p id="siemResult" class="siem-result">
+                Showing all attractions
+            </p>
+
+            <!-- Attraction Cards -->
+            <div class="siem-grid" id="siemGrid">
+
+                <!-- 1. Angkor Wat -->
+                <article class="siem-card" data-category="temple">
+
+                    <span class="siem-number">01</span>
+                    <span class="siem-tag">Historical Temple</span>
+
+                    <h4>Angkor Wat</h4>
+
+                    <p>
+                        Angkor Wat is Cambodia's most famous temple
+                        and a symbol of the country. It was built
+                        in the early 12th century during the reign
+                        of King Suryavarman II. Visitors can admire
+                        its impressive towers and detailed stone carvings.
+                    </p>
+
+                    <div class="siem-details">
+                        <p>
+                            Angkor Wat is recognized as a UNESCO
+                            World Heritage Site. It is especially
+                            famous for its sunrise views, galleries,
+                            bas-reliefs, and five central towers.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- 2. Bayon Temple -->
+                <article class="siem-card" data-category="temple">
+
+                    <span class="siem-number">02</span>
+                    <span class="siem-tag">Ancient Architecture</span>
+
+                    <h4>Bayon Temple</h4>
+
+                    <p>
+                        Bayon Temple is famous for its large stone
+                        faces carved into its towers. It is located
+                        in the center of Angkor Thom and represents
+                        an important part of Khmer architecture.
+                    </p>
+
+                    <div class="siem-details">
+                        <p>
+                            The temple was built in the late 12th
+                            or early 13th century under King
+                            Jayavarman VII. Visitors can explore
+                            its towers and detailed stone carvings.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- 3. Ta Prohm -->
+                <article class="siem-card" data-category="temple">
+
+                    <span class="siem-number">03</span>
+                    <span class="siem-tag">Nature and History</span>
+
+                    <h4>Ta Prohm Temple</h4>
+
+                    <p>
+                        Ta Prohm is known for giant tree roots
+                        growing over ancient stone walls. The
+                        combination of trees and temple ruins
+                        creates a unique atmosphere.
+                    </p>
+
+                    <div class="siem-details">
+                        <p>
+                            Ta Prohm was established under
+                            King Jayavarman VII. It is also
+                            famous as a filming location for
+                            the movie Tomb Raider.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- 4. Angkor Thom -->
+                <article class="siem-card" data-category="temple">
+
+                    <span class="siem-number">04</span>
+                    <span class="siem-tag">Historical City</span>
+
+                    <h4>Angkor Thom</h4>
+
+                    <p>
+                        Angkor Thom was an important ancient
+                        Khmer capital. It contains Bayon Temple,
+                        the Terrace of the Elephants, and several
+                        historical gates.
+                    </p>
+
+                    <div class="siem-details">
+                        <p>
+                            The ancient city is surrounded by
+                            walls and a moat. Its five gates
+                            are decorated with impressive
+                            sculptures and architectural details.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- 5. Tonle Sap -->
+                <article class="siem-card" data-category="nature">
+
+                    <span class="siem-number">05</span>
+                    <span class="siem-tag">Natural Attraction</span>
+
+                    <h4>Tonlé Sap Lake</h4>
+
+                    <p>
+                        Tonlé Sap is the largest freshwater lake
+                        in Southeast Asia. Visitors can explore
+                        floating villages, observe fishing
+                        activities, and learn about life on the water.
+                    </p>
+
+                    <div class="siem-details">
+                        <p>
+                            The lake is important to Cambodia's
+                            ecosystem and fishing industry.
+                            Its water levels change significantly
+                            between the dry and rainy seasons.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- 6. Pub Street -->
+                <article class="siem-card" data-category="entertainment">
+
+                    <span class="siem-number">06</span>
+                    <span class="siem-tag">Entertainment</span>
+
+                    <h4>Pub Street</h4>
+
+                    <p>
+                        Pub Street is a popular entertainment
+                        area in Siem Reap. It offers restaurants,
+                        cafés, local food, shopping, and nightlife
+                        for visitors.
+                    </p>
+
+                    <div class="siem-details">
+                        <p>
+                            Visitors can enjoy Cambodian dishes,
+                            explore nearby night markets,
+                            purchase souvenirs, and experience
+                            the city's lively evening atmosphere.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p id="siemEmpty" class="siem-empty" hidden>
+                No attractions found. Please try another search.
+            </p>
+
+        </div>
+
+        <!-- Culture and Food -->
+        <div id="culture" class="siem-culture">
+
+            <p class="eyebrow">Local Experiences</p>
+            <h3>Culture, Food and Activities</h3>
+
+            <div class="siem-grid">
+
+                <article class="siem-card">
+                    <h4>Khmer Traditional Culture</h4>
+                    <p>
+                        Experience traditional Apsara dancing,
+                        Khmer music, traditional clothing,
+                        and Cambodian cultural performances.
+                    </p>
+                </article>
+
+                <article class="siem-card">
+                    <h4>Traditional Khmer Food</h4>
+                    <p>
+                        Try Amok fish, beef lok lak, Khmer noodles,
+                        Num Banh Chok, and other traditional
+                        Cambodian dishes.
+                    </p>
+                </article>
+
+                <article class="siem-card">
+                    <h4>Local Markets</h4>
+                    <p>
+                        Visit the Old Market and Night Market to
+                        discover Cambodian handicrafts, souvenirs,
+                        clothing, and local products.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+
+        <!-- Travel Itinerary -->
+        <div id="itinerary" class="siem-itinerary">
+
+            <p class="eyebrow">Travel Guide</p>
+            <h3>Recommended 3-Day Itinerary</h3>
+
+            <div class="siem-day">
+                <span>DAY 01</span>
+                <div>
+                    <h4>Explore Ancient Temples</h4>
+                    <p>
+                        Visit Angkor Wat at sunrise, explore
+                        Angkor Thom, and discover Bayon Temple
+                        and Ta Prohm.
+                    </p>
+                </div>
+            </div>
+
+            <div class="siem-day">
+                <span>DAY 02</span>
+                <div>
+                    <h4>Discover Local Life</h4>
+                    <p>
+                        Visit Tonlé Sap Lake, explore a floating
+                        village, and enjoy local Cambodian food
+                        and traditional culture.
+                    </p>
+                </div>
+            </div>
+
+            <div class="siem-day">
+                <span>DAY 03</span>
+                <div>
+                    <h4>Shopping and Entertainment</h4>
+                    <p>
+                        Visit local markets, explore the city,
+                        buy souvenirs, and enjoy the atmosphere
+                        around Pub Street.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Travel Tips -->
+        <div class="siem-tips">
+
+            <h3>Travel Tips for Visitors</h3>
+
+            <ul>
+                <li>Wear comfortable clothes and walking shoes.</li>
+                <li>Bring drinking water and sun protection.</li>
+                <li>Dress respectfully when visiting temples.</li>
+                <li>Start temple visits early in the morning.</li>
+                <li>Respect local traditions and religious places.</li>
+                <li>Check temple entrance fees and opening hours before visiting.</li>
+            </ul>
+
+        </div>
+
+    </div>
+</section>
+</main>
+
+<footer>
+    <div class="wrap">
+        <span>Discover Cambodia — Siem Reap travel guide. Check prices, entry rules and opening times before you travel.</span>
+        <a href="#top">Back to top</a>
+    </div>
+</footer>
+
+</body>
+</html>
