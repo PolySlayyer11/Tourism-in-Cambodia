@@ -1,94 +1,226 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    const cards = [...document.querySelectorAll(".md-card")];
+    // =====================================
+    // GET HTML ELEMENTS
+    // =====================================
 
-    const search = document.getElementById("md-search");
+    const searchInput = document.getElementById("md-search");
 
-    const filterButtons = [
-        ...document.querySelectorAll(".md-filters button")
-    ];
+    const filterButtons = document.querySelectorAll(
+        ".md-filters button"
+    );
 
-    const count = document.getElementById("md-count");
+    const cards = document.querySelectorAll(
+        ".md-card"
+    );
 
-    const empty = document.getElementById("md-empty");
+    const countText = document.getElementById("md-count");
 
-    let activeFilter = "all";
+    const emptyMessage = document.getElementById("md-empty");
 
 
-    // SEARCH AND FILTER
-    function updateCards() {
+    // =====================================
+    // CURRENT FILTER
+    // =====================================
 
-        const term = search.value.trim().toLowerCase();
+    let currentFilter = "all";
 
-        let visible = 0;
 
-        cards.forEach(card => {
+    // =====================================
+    // SEARCH AND FILTER FUNCTION
+    // =====================================
 
-            const categoryMatch =
-                activeFilter === "all" ||
-                card.dataset.category === activeFilter;
+    function filterPlaces() {
 
-            const textMatch =
-                card.textContent.toLowerCase().includes(term);
+        const searchText = searchInput.value
+            .toLowerCase()
+            .trim();
 
-            const show = categoryMatch && textMatch;
+        let visibleCount = 0;
 
-            card.hidden = !show;
 
-            if (show) {
-                visible++;
+        cards.forEach(function (card) {
+
+            const category = card.dataset.category;
+
+            const cardText = card.textContent.toLowerCase();
+
+            const matchesCategory =
+                currentFilter === "all" ||
+                category === currentFilter;
+
+            const matchesSearch =
+                cardText.includes(searchText);
+
+            const shouldShow =
+                matchesCategory && matchesSearch;
+
+
+            if (shouldShow) {
+
+                card.style.display = "";
+
+                visibleCount++;
+
+            } else {
+
+                card.style.display = "none";
+
             }
 
         });
 
-        count.textContent =
-            `Showing ${visible} of ${cards.length} places`;
 
-        empty.hidden = visible !== 0;
+        // Update result count
+
+        countText.textContent =
+            "Showing " + visibleCount +
+            " of " + cards.length + " places";
+
+
+        // Show or hide no-result message
+
+        if (visibleCount === 0) {
+
+            emptyMessage.hidden = false;
+
+        } else {
+
+            emptyMessage.hidden = true;
+
+        }
+
+
+        // Hide region headings when their region has no visible cards
+
+        document.querySelectorAll(
+            ".md-region-heading"
+        ).forEach(function (heading) {
+
+            let nextElement = heading.nextElementSibling;
+
+            let hasVisibleCard = false;
+
+            while (
+                nextElement &&
+                !nextElement.classList.contains("md-region-heading")
+            ) {
+
+                if (
+                    nextElement.classList.contains("md-card") &&
+                    nextElement.style.display !== "none"
+                ) {
+
+                    hasVisibleCard = true;
+                    break;
+
+                }
+
+                nextElement = nextElement.nextElementSibling;
+
+            }
+
+            heading.style.display =
+                hasVisibleCard ? "" : "none";
+
+        });
 
     }
 
 
-    // SEARCH INPUT
-    search.addEventListener("input", updateCards);
-
-
+    // =====================================
     // FILTER BUTTONS
-    filterButtons.forEach(button => {
+    // =====================================
+
+    filterButtons.forEach(function (button) {
 
         button.addEventListener("click", function () {
 
-            activeFilter = button.dataset.filter;
+            // Remove active class from all buttons
 
-            filterButtons.forEach(item => {
-                item.classList.toggle("active", item === button);
+            filterButtons.forEach(function (item) {
+
+                item.classList.remove("active");
+
             });
 
-            updateCards();
+
+            // Add active class to selected button
+
+            button.classList.add("active");
+
+
+            // Update filter
+
+            currentFilter = button.dataset.filter;
+
+
+            // Apply filters
+
+            filterPlaces();
 
         });
 
     });
 
 
+    // =====================================
+    // SEARCH INPUT
+    // =====================================
+
+    searchInput.addEventListener(
+        "input",
+        filterPlaces
+    );
+
+
+    // =====================================
     // READ MORE / READ LESS
-    document.querySelectorAll(".md-read").forEach(button => {
+    // =====================================
 
-        button.addEventListener("click", function () {
+    document.querySelectorAll(".md-read").forEach(
+        function (button) {
 
-            const card = button.closest(".md-card");
+            button.addEventListener("click", function () {
 
-            const expanded = card.classList.toggle("expanded");
+                const cardBody = button.closest(
+                    ".md-card-body"
+                );
 
-            button.textContent =
-                expanded ? "Read Less" : "Read More";
-
-        });
-
-    });
+                const extraText = cardBody.querySelector(
+                    ".md-extra"
+                );
 
 
-    updateCards();
+                if (extraText.classList.contains("show")) {
+
+                    // Hide extra description
+
+                    extraText.classList.remove("show");
+
+                    button.textContent = "Read More";
+
+                } else {
+
+                    // Show extra description
+
+                    extraText.classList.add("show");
+
+                    button.textContent = "Read Less";
+
+                }
+
+            });
+
+        }
+    );
+
+
+    // =====================================
+    // INITIALIZE PAGE
+    // =====================================
+
+    filterPlaces();
 
 });

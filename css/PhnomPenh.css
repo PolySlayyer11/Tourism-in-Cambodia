@@ -9,6 +9,7 @@
 .pp-about { display: grid; grid-template-columns: 1.5fr 1fr; gap: 22px; margin: 32px 0 58px; }
 .pp-panel, .pp-card, .pp-day { background: var(--surface, #fff); border: 1px solid var(--line, #ddd); border-radius: 16px; padding: 22px; }
 .pp-panel p, .pp-card p, .pp-day p { line-height: 1.75; }
+.pp-panel p + p { margin-top: 12px; }
 .pp-facts ul, .pp-tips ul { padding-left: 22px; line-height: 1.9; }
 .pp-section-block { margin: 56px 0; }
 .pp-section-block > h2 { margin: 8px 0 22px; }
@@ -23,7 +24,7 @@
 .pp-card img { display: block; width: calc(100% + 44px); max-width: none; height: 190px; object-fit: cover; margin: 16px -22px 18px; }
 .pp-number { color: var(--accent, #a9782b); font-weight: 800; margin-right: 10px; }
 .pp-tag { color: var(--muted, #666); font-size: .82rem; }
-.pp-more { display: none; }
+.pp-more { display: none; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line, #ddd); }
 .pp-card.expanded .pp-more { display: block; }
 .pp-read-more { border: 0; padding: 8px 0; color: var(--accent, #9a6a22); background: transparent; font: inherit; font-weight: 700; cursor: pointer; }
 .pp-day { display: flex; gap: 22px; margin: 14px 0; }

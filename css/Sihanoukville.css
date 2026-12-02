@@ -1,8 +1,8 @@
 /* Sihanoukville destination page */
-:root{--coast:#087e8b;--deep:#063b4c;--sand:#f5efe3;--ink:#17313a;--muted:#64777d;--white:#fff}
+:root{--coast:#087e8b;--deep:#063b4c;--sand:#f5efe3;--ink:#17313a;--muted:#64777d;--white:#fff;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+body{margin:0;background:var(--white);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
 a{color:inherit}
 .wrap{width:min(1120px,92%);margin:auto}
 .top{background:#fff;border-bottom:1px solid #e7eeee;position:relative;z-index:2}
@@ -31,6 +31,7 @@ h2{font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.2;margin-bottom:18px;color:v
 .filters input,.filters select{padding:12px 14px;border:1px solid #cbd9dc;border-radius:10px;font:inherit;background:#fff}
 .filters input{flex:1;min-width:180px}
 .places-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.place-card[hidden]{display:none}
 .place-card{border:1px solid #e3ebec;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 24px rgba(12,52,60,.06);transition:transform .2s,box-shadow .2s}
 .place-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(12,52,60,.12)}
 .place-card>img{width:100%;height:220px;object-fit:cover;display:block;background:#e8f0ef}

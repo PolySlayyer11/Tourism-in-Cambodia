@@ -9,6 +9,7 @@
 .bb-about { display: grid; grid-template-columns: 1.5fr 1fr; gap: 22px; margin: 32px 0 58px; }
 .bb-panel, .bb-card, .bb-day { background: var(--surface, #fff); border: 1px solid var(--line, #ddd); border-radius: 16px; padding: 22px; }
 .bb-panel p, .bb-card p, .bb-day p { line-height: 1.75; }
+.bb-panel p + p { margin-top: 12px; }
 .bb-facts ul, .bb-tips ul { padding-left: 22px; line-height: 1.9; }
 .bb-section-block { margin: 56px 0; }
 .bb-section-block > h2 { margin: 8px 0 22px; }
@@ -23,7 +24,7 @@
 .bb-card img { display: block; width: calc(100% + 44px); max-width: none; height: 190px; object-fit: cover; margin: 16px -22px 18px; }
 .bb-number { color: var(--accent, #a9782b); font-weight: 800; margin-right: 10px; }
 .bb-tag { color: var(--muted, #666); font-size: .82rem; }
-.bb-more { display: none; }
+.bb-more { display: none; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line, #ddd); }
 .bb-card.expanded .bb-more { display: block; }
 .bb-read-more { border: 0; padding: 8px 0; color: var(--accent, #9a6a22); background: transparent; font: inherit; font-weight: 700; cursor: pointer; }
 .bb-day { display: flex; gap: 22px; margin: 14px 0; }
